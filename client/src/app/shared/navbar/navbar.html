@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <button (click)="home()">Home</button>
+<div>
+  @if(authService.isLoggedIn()){
+    <span class="log">Hello, {{ authService.currentUser() }}</span>
+  }@else{
+    <button (click)="login()">Login</button>
+  }
+
+  <button (click)="cart()">
+    Cart @if(cartOutlet.totalQuantity() > 0){
+    <span class="cart-count">{{ cartOutlet.totalQuantity() }}</span>
+    }
+  </button>
+</div>
+</nav>

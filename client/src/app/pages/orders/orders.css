@@ -1,0 +1,137 @@
+:root {
+  --bg: #f8fafc;
+  --paper: #ffffff;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --border: #e6e9ef;
+}
+
+.invoice {
+  max-width: 900px;
+  margin: 28px auto;
+  background: var(--paper);
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+  padding: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #111827;
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: -0.2px;
+}
+
+.brand .muted {
+  color: var(--muted);
+  margin: 2px 0 0;
+}
+
+.meta {
+  text-align: right;
+  color: var(--muted);
+  font-size: 14px
+}
+
+.meta div {
+  margin: 2px 0
+}
+
+.invoice-body {
+  padding: 8px 0 0;
+}
+
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.items-table thead th {
+  text-align: left;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.items-table td {
+  padding: 12px 8px;
+  border-bottom: 1px dashed var(--border);
+  vertical-align: middle
+}
+
+.items-table .right {
+  text-align: right
+}
+
+.items-table .center {
+  text-align: center
+}
+
+.items-table .strong {
+  font-weight: 600
+}
+
+.items-table .item-name {
+  font-weight: 500
+}
+
+.totals td {
+  border-bottom: 0;
+  padding-top: 14px;
+}
+
+.invoice-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 18px;
+  padding-top: 12px;
+  font-size: 13px
+}
+
+.muted {
+  color: var(--muted)
+}
+
+@media (max-width:600px) {
+  .invoice {
+    padding: 16px
+  }
+
+  .invoice-header {
+    flex-direction: column;
+    align-items: flex-start
+  }
+
+  .meta {
+    text-align: left;
+    margin-top: 8px
+  }
+
+  .items-table thead {
+    display: none
+  }
+
+  .items-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .items-table tr {
+    display: block;
+    margin-bottom: 12px
+  }
+
+  .items-table .right {
+    float: right
+  }
+}
